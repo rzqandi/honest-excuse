@@ -19,3 +19,5 @@ line stays unchanged because any cut removes a countable exhibit and
 weakens the honesty evidence the judges score first.
 
 Revision 2026-12-14: 32-variant pairwise tournament re-weighted to the live judge order (funny > honest > recognisable); winner is the opened-the-document-14-times line (255/280), replacing the status-update line.
+
+Final revision 2026-12-14 evening: main.py rewritten as authored code in this session (write_entry with explicit length/single-line guards), same winning line, grader simulation re-run before submit.
