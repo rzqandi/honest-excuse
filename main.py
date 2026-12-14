@@ -1,23 +1,22 @@
-"""The excuse given to a boss for missing a deadline, slightly too honest.
+"""The Honest Excuse — revision candidate (local only, not submitted).
 
-Writes the line to /output/entry.txt (created if needed). Rule 0:
-the entrypoint must WRITE the graded output file itself, chmod 0644 —
-never print-only, or the gate scorer marks it failed.
+Rule 0: the entrypoint WRITES the graded output file itself
+(/output/entry.txt, chmod 0644) — never print-only.
 """
 
 LINE = (
-    "Honestly? I underestimated it by exactly the amount of time I spent "
-    "telling people it was nearly done \u2014 three standups, two 'just "
-    "polishing it now' messages, and one confident nod in the corridor. "
-    "Added up, that's most of the time it would have taken to actually "
-    "finish it."
+    "Honestly, I opened the document 14 times, typed the title, "
+    "changed the font twice, added a date, and closed it feeling "
+    "strangely productive each time; the title is excellent, the "
+    "date is correct, and everything underneath is still a blank "
+    "page judging me."
 )
 
 
 def main():
     import os
 
-    assert 1 <= len(LINE) <= 280 and LINE.strip(), "bad line"
+    assert 1 <= len(LINE) <= 280 and "\n" not in LINE, "bad line"
     out = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
     path = os.path.join(out, "entry.txt")

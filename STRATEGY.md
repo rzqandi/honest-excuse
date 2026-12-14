@@ -17,3 +17,5 @@ Revision after local grader run (2026-12-14): verified main.py writes
 entry.txt at 273 characters, chmod 0644, in a clean directory; the
 line stays unchanged because any cut removes a countable exhibit and
 weakens the honesty evidence the judges score first.
+
+Revision 2026-12-14: 32-variant pairwise tournament re-weighted to the live judge order (funny > honest > recognisable); winner is the opened-the-document-14-times line (255/280), replacing the status-update line.
